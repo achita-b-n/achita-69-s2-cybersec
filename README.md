@@ -1,4 +1,11 @@
-# achita-69-s2-cybersec
-รหัสนักศึกษา:0568604050XXX
-ความคาดหวังของวิชานี้: คาดหวังว่าอยากให้ตัวเองได้มีพื้นฐานหรือการรักษาความปลอดภัยทางไซเบอร์บ้าง 
-และมีวิธีการป้องกันจากการโดนแฮกข้อมูล และก็อยากนำความรู้ที่ได้ไปปรับใช้ในการทำงานในอนาคตบ้าง
+# Cyber Security
+
+# Information
+- Authen Chungthaisong
+- 0568604050XXX
+- Expectations for this course
+What I expect from this course is cybersecurity,
+remote computer attacks, and learning about system defenses,
+including the use of hacking tools.
+I hope to work in cybersecurity in the future.
+
